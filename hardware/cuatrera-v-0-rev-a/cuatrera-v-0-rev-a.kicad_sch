@@ -384,151 +384,151 @@
 		(at 35.56 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "460d6eba-9e84-4ef3-ae0d-d9eff5ad7aaa")
+		(uuid "ee2d88fa-8425-4d62-970e-f1e0b2f72f07")
 	)
 	(junction
 		(at 40.64 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "609c43de-b4fd-42d4-8b5f-49a2af8443ce")
+		(uuid "d56bbe75-83db-4da7-8f7f-46e88ba96f75")
 	)
 	(junction
 		(at 45.72 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "6363780e-37b8-4ba8-9706-489da5e82819")
+		(uuid "1adc9225-eb5a-4c9b-9b85-9a277cc48973")
 	)
 	(junction
 		(at 35.56 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "28c1610a-7d50-4816-82fe-ca4de12f7956")
+		(uuid "130566f9-e338-4fab-b41c-14e0c3de3dfa")
 	)
 	(junction
 		(at 40.64 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "1bd89696-4349-4e7a-89cf-1c3f563a3550")
+		(uuid "7c461d3a-e396-48c6-8ba6-09753fe08435")
 	)
 	(junction
 		(at 45.72 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8f9b735d-f74b-435a-b2b7-b5a918c35a65")
+		(uuid "18d67643-13b2-468d-a063-144bf2deb671")
 	)
 	(junction
 		(at 93.98 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "5afb4793-05ed-403d-aa44-96b14af39cf4")
+		(uuid "32d0dd03-bba8-4dbd-a3b7-faf7b135851c")
 	)
 	(junction
 		(at 93.98 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "b9bd2b72-cd07-4580-9ed7-d926234fef01")
+		(uuid "e0e7b5fa-2426-4df8-a743-31d522a63068")
 	)
 	(junction
 		(at 147.32 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "b89a3e83-01e4-4795-b5ce-d13f203fe34b")
+		(uuid "fe1c5828-672e-4d2c-8394-64cea7078dbf")
 	)
 	(junction
 		(at 147.32 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "36e533be-86be-4410-9964-9cddb8d74b3a")
+		(uuid "b46055e7-6a1b-492d-bf81-dd67d43a5052")
 	)
 	(junction
 		(at 152.4 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "ec50a03e-a8fd-4523-b9be-8c5a6c3c4d53")
+		(uuid "26793475-9e1a-49d9-b4ed-7e1556e15f72")
 	)
 	(junction
 		(at 200.66 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d331d8b3-bb58-44b2-baa1-1672f9f6a526")
+		(uuid "34294b5e-52de-48bd-86e8-bcedfa7f4552")
 	)
 	(junction
 		(at 200.66 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "3de61570-d962-4e51-b64c-aaa3f38ba180")
+		(uuid "0d35c3f7-432c-4227-be3e-445381972fb0")
 	)
 	(junction
 		(at 254 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e7ae6b47-3908-494d-86fd-93fbac8dbfce")
+		(uuid "38627e9c-023b-45b4-af5a-f68ec5a1e8a4")
 	)
 	(junction
 		(at 254 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "74d53e4e-28bc-4e38-9183-f883f02b6bdc")
+		(uuid "2edb3114-a32c-4275-8128-9a7f8dff784f")
 	)
 	(junction
 		(at 248.92 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "3e64bfcc-5ba9-4ecf-9490-fe9a1b417877")
+		(uuid "0b1fb9ad-fd96-4c3a-bb0c-f50f3e4fab76")
 	)
 	(junction
 		(at 259.08 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "2688ad47-f7de-4367-9cd4-71417d61552e")
+		(uuid "cde15f10-a2c5-4d73-a2b9-765a3b2b4eac")
 	)
 	(junction
 		(at 40.64 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d601d3f2-23ff-446e-8163-0d9be6f59b2a")
+		(uuid "35e2fe2c-de26-47fa-959f-62af832b080d")
 	)
 	(junction
 		(at 40.64 152.4)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "581f807a-8f0b-4763-8e36-15ce825e1ec0")
+		(uuid "1b5b13c0-6866-4b0a-af15-29397eac96ef")
 	)
 	(junction
 		(at 93.98 127)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8ce7c95e-24a0-4862-b0ed-3189e61f5334")
+		(uuid "dac85951-3857-465f-9c85-526d08ddb18e")
 	)
 	(junction
 		(at 93.98 152.4)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "cad84c95-b0f8-49de-ac7b-6e59fdde9a13")
+		(uuid "377a3b65-e543-49f5-b812-ab4ec5693baf")
 	)
 	(junction
 		(at 147.32 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "3b13fdd2-1ff8-4e45-9411-e9a2985ded0c")
+		(uuid "edeabe2e-481a-4903-ace0-688214ddc7c6")
 	)
 	(junction
 		(at 147.32 152.4)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f1589b06-e4eb-4621-b8ed-bcb56a8f3daa")
+		(uuid "0c867a75-58d0-4beb-9853-f05b2753d248")
 	)
 	(junction
 		(at 200.66 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "1f76d337-63e7-43b5-80a6-e3eef8889dea")
+		(uuid "f6830adb-5afb-4dce-bb97-9aebe37cc26e")
 	)
 	(junction
 		(at 200.66 152.4)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "43401abb-1f71-4e6c-8bf5-e2f2e3e468e7")
+		(uuid "eca3d388-c164-4d65-8d52-026dda727870")
 	)
 	(wire
 		(pts
@@ -538,7 +538,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9abe3e4d-93f9-47a6-9f97-286ad9196441")
+		(uuid "525623e6-58a0-4979-af5a-ae33ba7986c0")
 	)
 	(wire
 		(pts
@@ -548,7 +548,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "608c9cc1-569d-4222-8141-84806371b15a")
+		(uuid "8cf31167-cf96-457b-b1f7-d5f2ceefd15d")
 	)
 	(wire
 		(pts
@@ -558,7 +558,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3d1c611d-221a-4dbc-a59b-3b5c68b7013e")
+		(uuid "df5c0c6d-499d-4ef3-99a8-d1905b9ec4a2")
 	)
 	(wire
 		(pts
@@ -568,7 +568,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a7c50260-91eb-4f8f-9537-4df1810a8ec3")
+		(uuid "581bc168-67ba-47e6-8fe9-05f6f90c1741")
 	)
 	(wire
 		(pts
@@ -578,7 +578,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "cc228d78-504e-4c8d-9eff-73fe1b8a1b5c")
+		(uuid "cd8e6bf2-b45f-447f-85c1-5bf09a669d73")
 	)
 	(wire
 		(pts
@@ -588,7 +588,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "72fdfd14-1d42-48d2-aec1-1407db69af4f")
+		(uuid "5e40edce-2d30-42f7-9cfc-87868a29f38e")
 	)
 	(wire
 		(pts
@@ -598,7 +598,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6e5ca235-5d79-4d82-8433-622fd5a578e0")
+		(uuid "456c60da-c846-4563-84ee-15f4fe202824")
 	)
 	(wire
 		(pts
@@ -608,7 +608,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "07f4f706-fb2b-47b6-8461-b307bc1b204f")
+		(uuid "81a1650a-135c-47c6-b7e1-b84d365a96ec")
 	)
 	(wire
 		(pts
@@ -618,7 +618,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "18f0ae88-47af-4a7c-a52c-a81e37a553c6")
+		(uuid "06066431-6e14-48d6-b9ef-43ff8b0e6ff3")
 	)
 	(wire
 		(pts
@@ -628,7 +628,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3e768ef0-5d43-40cb-9521-f20cc0d00e73")
+		(uuid "09ba77e7-9336-4ebe-8a34-b8b64edc2298")
 	)
 	(wire
 		(pts
@@ -638,7 +638,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6ea574da-3cdb-46cc-87c0-1419eea87920")
+		(uuid "423b714d-b059-4a03-ba9a-2e56f4c0c098")
 	)
 	(wire
 		(pts
@@ -648,7 +648,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f263a085-1bd9-4aca-a361-9bc27034e181")
+		(uuid "96725d6f-8340-4fd2-832e-1f78dfdac4bd")
 	)
 	(wire
 		(pts
@@ -658,7 +658,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "78ad8bd6-cf9b-463a-9d4c-a10a38155ba2")
+		(uuid "3feb46f4-3bf9-4ec1-b1e8-3ac04515ebf2")
 	)
 	(wire
 		(pts
@@ -668,7 +668,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "fa82aa6a-78be-4404-a351-f43f4a5f5826")
+		(uuid "77e4c960-01f4-4fb1-bed8-79b274cfbaeb")
 	)
 	(wire
 		(pts
@@ -678,7 +678,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f3793217-bea9-49bf-aeb4-77ede6917f5c")
+		(uuid "ec3dec7d-64f1-4cf0-a8ef-8d25dc23f38a")
 	)
 	(wire
 		(pts
@@ -688,7 +688,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0bfacd04-ff18-47b7-a5e0-3017e2bcf55c")
+		(uuid "5a866604-fe21-4e83-a9b7-d6752c72a281")
 	)
 	(wire
 		(pts
@@ -698,7 +698,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d4d78146-e738-4257-ab0f-7ed0857d1a50")
+		(uuid "52e5db4d-e438-4913-8b12-d8d82116f7f7")
 	)
 	(wire
 		(pts
@@ -708,7 +708,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "bb18280f-6f25-4478-9012-3bb7e77195f7")
+		(uuid "2627fd09-e096-43b7-8d66-afd32505ae9a")
 	)
 	(wire
 		(pts
@@ -718,7 +718,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "61ffe0e7-1b20-46d6-917c-c8ad4f23e3fd")
+		(uuid "5d799905-84a9-4fe9-bcfa-d18ba7ec96db")
 	)
 	(wire
 		(pts
@@ -728,7 +728,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "78f29f98-b8c1-47dc-b07a-f5e03021ee43")
+		(uuid "ef914cc9-9eba-49fe-b4d3-e643cfddec92")
 	)
 	(wire
 		(pts
@@ -738,7 +738,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c389a6c0-e968-4eb4-8533-998453500a34")
+		(uuid "6a31ea47-da08-4456-82d1-d90351a9abcc")
 	)
 	(wire
 		(pts
@@ -748,7 +748,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5d1e666f-4f4a-4553-8e4e-486a27a14b71")
+		(uuid "97abed20-99e1-4a71-96de-5be09793fd02")
 	)
 	(wire
 		(pts
@@ -758,7 +758,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a35e1560-0eb4-4e05-bad9-98547092a7bf")
+		(uuid "fedab5f7-0ef5-49d9-80dd-5bc96f5a47d2")
 	)
 	(wire
 		(pts
@@ -768,7 +768,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "773a7cd7-ae39-42b7-9be7-0bbaf87d4203")
+		(uuid "62c5d01f-901f-4417-b844-ebc4c359af66")
 	)
 	(wire
 		(pts
@@ -778,7 +778,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "12ec7522-aa49-4a30-bbbf-392cbe216a6a")
+		(uuid "67458e3d-c749-4884-9440-631d83a258b9")
 	)
 	(wire
 		(pts
@@ -788,7 +788,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9ebfa07c-52c8-4a38-ac17-abf968bd8896")
+		(uuid "04ad9445-4459-492d-b623-c1098f00dd64")
 	)
 	(wire
 		(pts
@@ -798,7 +798,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d2e6a409-c3a4-44ef-a4a1-85a3bb61e2fa")
+		(uuid "6ec76f42-d684-4957-8c03-a591ebaf71c2")
 	)
 	(wire
 		(pts
@@ -808,7 +808,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "55345231-209d-4aff-b6ef-7066251e1d59")
+		(uuid "8a251ea5-d2b2-4023-a1c5-949040fa4617")
 	)
 	(wire
 		(pts
@@ -818,7 +818,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1ee6a21c-5ee0-4f47-9b30-7c37eab97405")
+		(uuid "c9c526ba-d37b-455a-96af-6e1193cbf939")
 	)
 	(wire
 		(pts
@@ -828,7 +828,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d27bc2cb-b04f-4711-8682-9f7543a7cb7b")
+		(uuid "02b1b4e0-8bab-4bf8-8203-f9d8f88dd0d7")
 	)
 	(wire
 		(pts
@@ -838,7 +838,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ac2bc790-a389-4f32-882b-9a759e0dc21d")
+		(uuid "82448d9e-aa1c-4bee-afaa-fa5649959b28")
 	)
 	(wire
 		(pts
@@ -848,7 +848,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e0436218-207b-4d61-afef-856ada6eccf5")
+		(uuid "aa3d4d4c-7b46-4b42-946d-bd34dd539027")
 	)
 	(wire
 		(pts
@@ -858,7 +858,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2a7f54cf-92b4-4d19-89bf-de5ad43b5c99")
+		(uuid "e0934cba-2289-40dc-91d0-f54e30516f46")
 	)
 	(wire
 		(pts
@@ -868,7 +868,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "07fcef48-d6a2-4e1d-a8e3-5d9bb800bdfa")
+		(uuid "2e25ed73-9dc7-48bc-9cc2-ac3316d7a20b")
 	)
 	(wire
 		(pts
@@ -878,7 +878,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6d150ed7-3905-4902-83f8-98a150f738fe")
+		(uuid "b2a7df30-e614-4173-92ff-93e19f27ab57")
 	)
 	(wire
 		(pts
@@ -888,7 +888,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "96533fd8-be45-408e-836d-c6cda06efe62")
+		(uuid "15b769e4-073c-4d08-81af-7ba40d9536ae")
 	)
 	(wire
 		(pts
@@ -898,7 +898,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b2844130-20ff-4b6f-bad6-4a4c64b62ebc")
+		(uuid "1eee2f78-f702-4aed-abce-62352f2a5d60")
 	)
 	(wire
 		(pts
@@ -908,7 +908,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "79f484c7-1ca6-4748-b4d0-e85043fca3eb")
+		(uuid "c0c5862f-de38-4c42-8d3f-2139bdf83fe2")
 	)
 	(wire
 		(pts
@@ -918,7 +918,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "126a6025-e187-4a49-951b-928695b69e1c")
+		(uuid "be2ecae6-3993-439f-b4d3-55e4275d6e19")
 	)
 	(wire
 		(pts
@@ -928,7 +928,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1bfd4010-b25b-40f1-83ac-82ca6269afb1")
+		(uuid "1b0e3040-fc36-4087-bc78-61bc5d11a0d1")
 	)
 	(wire
 		(pts
@@ -938,7 +938,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "57d87944-53a7-4ce4-97d0-4b7d2ed60a18")
+		(uuid "7e29d483-821f-4827-9bee-08f82a641e6d")
 	)
 	(wire
 		(pts
@@ -948,7 +948,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "896af110-9d3a-463e-a0ce-85a6489c0487")
+		(uuid "71babf85-efea-4ad9-826b-c99bebef524a")
 	)
 	(wire
 		(pts
@@ -958,7 +958,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3f71b301-244b-47d3-ab1f-905f8fb867f3")
+		(uuid "a26880b0-d432-45e7-a02c-90c53ad7a554")
 	)
 	(wire
 		(pts
@@ -968,7 +968,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c5379e0a-c95d-4b16-b6fe-bba5aea33487")
+		(uuid "efcc3a66-9743-4c4b-a698-bf1d229fb348")
 	)
 	(wire
 		(pts
@@ -978,7 +978,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9eb765fe-9918-462d-9da9-d18047ff10fd")
+		(uuid "edcee205-3fef-4472-8967-e229c3a74da9")
 	)
 	(wire
 		(pts
@@ -988,7 +988,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a44002c3-9b16-4219-a175-99c48656e331")
+		(uuid "e5c89b22-5d40-43c3-b825-1d0d189510f3")
 	)
 	(wire
 		(pts
@@ -998,7 +998,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ede9bf92-dd75-41ba-b0b8-b4bf7b89a598")
+		(uuid "93656580-252d-4799-b4c5-6437f1fe822e")
 	)
 	(wire
 		(pts
@@ -1008,7 +1008,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0a8b5e7d-7f6a-499c-86e1-681ed97e84b7")
+		(uuid "de9a9ee6-8b87-41ce-b92f-72e8d8a7b6c5")
 	)
 	(wire
 		(pts
@@ -1018,7 +1018,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0e6197d1-20ae-4216-8da6-595444793870")
+		(uuid "7df855b3-31bc-43e8-a7a9-6f35340317f1")
 	)
 	(wire
 		(pts
@@ -1028,7 +1028,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2bf2b898-7c66-46b0-9cfa-4f03e22f92cc")
+		(uuid "307cedda-99ea-4c68-982e-a3b02d9caf4a")
 	)
 	(wire
 		(pts
@@ -1038,7 +1038,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "78fc2355-1707-40dc-a2fb-04b8ecb04f15")
+		(uuid "c71394da-7fb7-4dfd-9f4b-5b7d4dfbf9ad")
 	)
 	(wire
 		(pts
@@ -1048,7 +1048,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "220901ed-d762-45f8-a064-dfd0c3462c78")
+		(uuid "e22d1e25-b59b-41a1-bd20-55fd572c892d")
 	)
 	(wire
 		(pts
@@ -1058,7 +1058,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5b439d29-af50-4b1d-8040-25f495474368")
+		(uuid "4e1fe571-35bc-4303-af53-393b845c060c")
 	)
 	(wire
 		(pts
@@ -1068,7 +1068,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "80e6783d-e5ca-4922-a5be-544540703690")
+		(uuid "aa71fee2-c0a7-4c31-af72-0e9d36daeee2")
 	)
 	(wire
 		(pts
@@ -1078,7 +1078,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "663f6749-1cc1-419a-87af-80ff860a9ac1")
+		(uuid "0bc03441-2b8f-49c8-989b-7a774140881d")
 	)
 	(wire
 		(pts
@@ -1088,7 +1088,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7144190f-a5f8-4afa-9aa6-4335e23661f6")
+		(uuid "0a01b607-950e-479e-bdf7-bb7379a16ab9")
 	)
 	(wire
 		(pts
@@ -1098,7 +1098,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4e990071-1f02-4173-845a-6fc6c18e4d4f")
+		(uuid "519136b3-4d31-40f2-96d9-3817bf04617c")
 	)
 	(wire
 		(pts
@@ -1108,7 +1108,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8ceabb6d-3b26-4757-94d7-e1e9a921a4d2")
+		(uuid "2ca067f1-1e7c-4bc5-9760-54e08d012577")
 	)
 	(wire
 		(pts
@@ -1118,7 +1118,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a8049b65-0c19-422f-a26c-e78432725510")
+		(uuid "b79f5522-3e77-458e-ac7d-1b7e3d8ed399")
 	)
 	(wire
 		(pts
@@ -1128,7 +1128,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "78015ff2-7f44-4af4-9ee5-7057aa1db507")
+		(uuid "80cf0ebc-b1bf-4bf4-ab55-3973711193e6")
 	)
 	(wire
 		(pts
@@ -1138,7 +1138,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5154d93c-58f0-4553-8b1b-ad4af2efcc02")
+		(uuid "f8bda8ef-0e67-4bd1-8559-10b3561c93b1")
 	)
 	(wire
 		(pts
@@ -1148,7 +1148,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4610abdd-03bd-4e92-8e59-e5069d61b8f8")
+		(uuid "f15aab3c-7077-44cf-b5fb-d9709d6d96b9")
 	)
 	(wire
 		(pts
@@ -1158,7 +1158,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6fc81615-8a64-40b3-89f2-b6c44acc86a6")
+		(uuid "ce0f0c8e-3c74-4085-8596-6aaf49cba6c3")
 	)
 	(wire
 		(pts
@@ -1168,7 +1168,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "30fbbf83-65b2-4f7a-8fd9-1f564dd345ce")
+		(uuid "c30bb229-1052-4ffd-88fb-aeed997e14e8")
 	)
 	(wire
 		(pts
@@ -1178,7 +1178,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b1eb9f4b-bd68-4396-9777-f549aaa6bffe")
+		(uuid "87a46830-a97d-43cd-85ae-22c0d902c79a")
 	)
 	(wire
 		(pts
@@ -1188,7 +1188,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8ee6f372-fb4d-4c32-8e14-6907767a66da")
+		(uuid "b033add0-884c-4a5d-b95b-e85e97573b81")
 	)
 	(wire
 		(pts
@@ -1198,7 +1198,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3d17cb5c-01b5-428d-8ee6-9cd0500b39c0")
+		(uuid "d26572d0-7489-4741-bdff-2605ee531aae")
 	)
 	(wire
 		(pts
@@ -1208,7 +1208,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3a49aaa5-b8ee-4c7d-8588-796a4d63f66f")
+		(uuid "ac618f91-8d31-47fb-8c96-06afffcf9863")
 	)
 	(wire
 		(pts
@@ -1218,7 +1218,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ad482315-301b-4edc-9ef0-b3bf92151eac")
+		(uuid "8da45439-f100-404f-845d-c507e9b1eca1")
 	)
 	(wire
 		(pts
@@ -1228,7 +1228,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a8ae3c50-4c6a-4f00-8eb3-3c5d48662c5f")
+		(uuid "d8ea3fa7-ed20-4add-bb5e-f18f95be28ae")
 	)
 	(wire
 		(pts
@@ -1238,7 +1238,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "dae76d78-d2f7-48f0-87dc-6377143d750d")
+		(uuid "fe0b6692-87e3-45a1-93d5-92c01c49e2e7")
 	)
 	(wire
 		(pts
@@ -1248,7 +1248,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "adb9c75b-c643-4a8c-95f2-8d156f1c6105")
+		(uuid "cfed51db-1e19-4dd1-a8b1-967b840d66a7")
 	)
 	(wire
 		(pts
@@ -1258,7 +1258,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "89870475-3c7a-4fd8-b409-a17cb4be637d")
+		(uuid "69fefe1b-f2f2-486e-a49a-cd46d1003ae2")
 	)
 	(wire
 		(pts
@@ -1268,7 +1268,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "02b6c349-cd1d-46ac-95d8-fa528ae53043")
+		(uuid "be29c206-76fb-4434-93a8-027362f6f9b7")
 	)
 	(wire
 		(pts
@@ -1278,7 +1278,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "082104f1-fc94-41b8-a408-3cbf8d53f3c9")
+		(uuid "72ace0e1-151a-4d85-a48a-973c1f293410")
 	)
 	(wire
 		(pts
@@ -1288,7 +1288,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8fd616cf-2a18-455c-800e-f1c73d8f3fc1")
+		(uuid "555ef02c-3585-443f-b95c-9db20f393199")
 	)
 	(wire
 		(pts
@@ -1298,7 +1298,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7a0a7ca4-4de0-412e-9d5f-b3feba65d6d8")
+		(uuid "ffd72572-8997-4f4e-8ffe-4b3b0a180cb7")
 	)
 	(wire
 		(pts
@@ -1308,7 +1308,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "daa4b823-9e00-4b84-a578-bca7464e324f")
+		(uuid "2fdedb5e-a24a-43e6-9ad5-921732b1eb0d")
 	)
 	(wire
 		(pts
@@ -1318,7 +1318,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "841b71e7-a9f8-4682-ab0f-121acf576e03")
+		(uuid "8763c01c-c5af-4042-94be-51ebf78ab5a1")
 	)
 	(wire
 		(pts
@@ -1328,7 +1328,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1e5eb4da-32ee-43c7-b3e7-c0affa107d3d")
+		(uuid "01d24788-1353-4145-a9cd-9eba015d9e58")
 	)
 	(wire
 		(pts
@@ -1338,7 +1338,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4fb87078-a323-4be8-a8ae-5bbba498cab5")
+		(uuid "bf4888f3-b6bb-432a-a66c-f334aaa81025")
 	)
 	(wire
 		(pts
@@ -1348,7 +1348,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ec566022-0688-4262-ab84-143a9cb67c06")
+		(uuid "1aa1b8eb-39e1-44cb-ba79-159eab756e7e")
 	)
 	(wire
 		(pts
@@ -1358,7 +1358,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ae88c833-ee3f-4cba-afa4-7852ed2ba89a")
+		(uuid "381823e9-5f95-4689-817a-042fe6a240a4")
 	)
 	(wire
 		(pts
@@ -1368,7 +1368,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2a63cdc4-dfe7-4440-82bb-887327761d20")
+		(uuid "db757c42-ebdd-4894-9b10-c4b7d68fb55a")
 	)
 	(wire
 		(pts
@@ -1378,7 +1378,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d0c35874-6a29-4b7b-91de-9e95fb7d764a")
+		(uuid "b5887fbf-1771-47fb-8b8d-738bb8e9f741")
 	)
 	(wire
 		(pts
@@ -1388,7 +1388,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0760c346-2883-49d0-92c3-4a11fd95a276")
+		(uuid "c263e84a-6de4-4823-a7d2-d9f62579c2d8")
 	)
 	(wire
 		(pts
@@ -1398,7 +1398,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "02e99294-975f-4810-810a-b8bf9531eb39")
+		(uuid "f48d9dce-c8ee-4caf-ac4c-a23956144f12")
 	)
 	(wire
 		(pts
@@ -1408,7 +1408,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9eb94c63-edde-4df1-81e4-3474ad7889c5")
+		(uuid "71c1a416-802d-441c-9a09-50b31f747181")
 	)
 	(wire
 		(pts
@@ -1418,7 +1418,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b1129ac1-9dac-4fb8-a83f-60017a2a4633")
+		(uuid "578e98d5-6838-416d-9b67-a9765c47b934")
 	)
 	(wire
 		(pts
@@ -1428,7 +1428,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e7c86888-48e0-48c5-902a-6612e5805e76")
+		(uuid "d2ebcc04-9806-4fc0-9d4b-e2159a5b0de5")
 	)
 	(wire
 		(pts
@@ -1438,7 +1438,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "15bb5831-df92-492d-80e9-8b212d1f6b16")
+		(uuid "c07fece5-d316-4eae-9993-449217d06747")
 	)
 	(wire
 		(pts
@@ -1448,7 +1448,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "763969b2-5ea9-4a32-8bac-790a2655c0a3")
+		(uuid "5f51c523-2a8a-445a-b7cf-26f74495f814")
 	)
 	(wire
 		(pts
@@ -1458,7 +1458,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3783abb4-d216-4472-92a2-805284225490")
+		(uuid "80448de1-fc16-468c-936e-874dbb728dfc")
 	)
 	(wire
 		(pts
@@ -1468,7 +1468,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a146e623-f367-438a-976d-14f08c42d042")
+		(uuid "7b5d49dd-335c-4eef-8f3b-6bd6202f1b40")
 	)
 	(wire
 		(pts
@@ -1478,7 +1478,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "24b18e47-b0e7-4f57-8447-c978157fa767")
+		(uuid "48aa3e32-7450-476a-acfe-37efc4eecd80")
 	)
 	(wire
 		(pts
@@ -1488,7 +1488,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5d29fb7a-1d8b-4f6f-8005-a90b5894d7d2")
+		(uuid "8441b686-5a14-4438-898e-22c6a9f5416f")
 	)
 	(wire
 		(pts
@@ -1498,7 +1498,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c5e18449-8a75-4d57-925f-d59944270276")
+		(uuid "19953d9e-418a-4ae0-a818-5fa227c603c2")
 	)
 	(wire
 		(pts
@@ -1508,7 +1508,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3ef5d63d-0617-49ff-a668-3b8c394db87c")
+		(uuid "9dd90b2f-a32d-409b-941f-63c7d5d0dc1a")
 	)
 	(wire
 		(pts
@@ -1518,7 +1518,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "87e4d42d-eeec-49e8-b99f-52e58dc0a376")
+		(uuid "f2f8db95-4a87-4ea0-b5c7-f0096824abdc")
 	)
 	(wire
 		(pts
@@ -1528,7 +1528,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "13713e61-48a3-4e1d-a22b-8dd3a51454da")
+		(uuid "adb65f88-64af-49fe-8f40-875f5c24cc18")
 	)
 	(wire
 		(pts
@@ -1538,7 +1538,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9ae98387-7190-4a02-ae15-0e28784351a4")
+		(uuid "7c4e178a-bea5-4ab6-acd1-1ccddd122ed2")
 	)
 	(wire
 		(pts
@@ -1548,7 +1548,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6f5fe8c2-d5e6-42b8-a673-fcc2160d7111")
+		(uuid "70b412ea-5169-4b75-a3b3-ac485c070a07")
 	)
 	(wire
 		(pts
@@ -1558,7 +1558,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e47a6a0a-18ea-452f-a664-aebf8c18f4eb")
+		(uuid "fa786cfc-dd3f-43e8-a935-068d63708ce2")
 	)
 	(wire
 		(pts
@@ -1568,7 +1568,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8aa04f72-5619-4bcc-b4e7-3416d911be87")
+		(uuid "40520ec7-3d82-4f18-ba24-ec790c27dcdc")
 	)
 	(wire
 		(pts
@@ -1578,7 +1578,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "20ecd945-99e0-43db-98fd-9e4f9e567300")
+		(uuid "0de6bf8e-3d3f-4e23-99bb-418629a1d909")
 	)
 	(wire
 		(pts
@@ -1588,7 +1588,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d9cf18a4-14c4-4e00-9687-b7bf2f2dc414")
+		(uuid "b42701d1-35a5-4564-88cc-bda31cb4b3c6")
 	)
 	(wire
 		(pts
@@ -1598,7 +1598,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6040b904-0f44-495c-8ada-deb000581e25")
+		(uuid "35c16707-3ed5-4755-ac6b-a540b9427239")
 	)
 	(wire
 		(pts
@@ -1608,7 +1608,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7bfa49d6-7341-45f3-a2d1-d38e30a15949")
+		(uuid "74f3a1a0-8472-4ab5-b315-04b77f33c9a5")
 	)
 	(wire
 		(pts
@@ -1618,7 +1618,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "46e98238-c9cb-4274-906e-a1201f5f67e8")
+		(uuid "b4cc0e36-8a26-4bac-9c52-e3877f0e431e")
 	)
 	(wire
 		(pts
@@ -1628,7 +1628,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "85ff949d-5332-4d81-9a13-78f33e819b75")
+		(uuid "fa509e6a-1abb-4269-ab6e-e6ec7c1fd5a3")
 	)
 	(wire
 		(pts
@@ -1638,7 +1638,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c2cd5d4e-ea73-46ac-87d4-75111c19a6fe")
+		(uuid "f0b98fe4-b8b4-46c4-9995-b7ba3d10e73c")
 	)
 	(wire
 		(pts
@@ -1648,7 +1648,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "bfca6d83-2c59-461c-8fdf-fe4a9ea2deae")
+		(uuid "30000a48-e92b-4861-84fe-a45cd2e47547")
 	)
 	(wire
 		(pts
@@ -1658,7 +1658,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6862812b-aa86-4c87-90b4-b1415bf9c2a8")
+		(uuid "be0cfc7d-5f23-425d-95b3-c240ba988f13")
 	)
 	(wire
 		(pts
@@ -1668,7 +1668,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "23dd3cc9-5cee-44f5-9568-dd0ee08aef23")
+		(uuid "60152730-bac9-4696-983d-4b8b29295b42")
 	)
 	(wire
 		(pts
@@ -1678,7 +1678,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f1ea4eb9-c5c1-4ce8-9885-d49e9e62204d")
+		(uuid "73bee9ca-dc9b-4bbe-81a1-44b1ad2c12ee")
 	)
 	(wire
 		(pts
@@ -1688,7 +1688,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "527f527f-60f0-432a-a1c2-268877c04f3b")
+		(uuid "bc2aaf55-e019-4fca-85e8-8bbf946a6a55")
 	)
 	(wire
 		(pts
@@ -1698,7 +1698,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "174db945-83cd-4806-983f-d27590bc45b2")
+		(uuid "d26760e6-a514-49b9-b335-1bba68450c4b")
 	)
 	(wire
 		(pts
@@ -1708,7 +1708,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f625d8be-6f8b-4343-aca4-1a5baee8d2a0")
+		(uuid "b6f5b4dc-73f8-44c5-ab49-0860415830cb")
 	)
 	(wire
 		(pts
@@ -1718,7 +1718,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "65e754df-4817-4030-80b4-4580f9349371")
+		(uuid "1c6b7b2a-1d53-46b7-b74b-06457a63a4cd")
 	)
 	(wire
 		(pts
@@ -1728,7 +1728,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "16290886-5eb6-4b59-962e-7c458e4b5109")
+		(uuid "253eab7b-3d7a-4a16-a1db-a6b639df85b0")
 	)
 	(wire
 		(pts
@@ -1738,7 +1738,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "20e59951-a46e-4d90-905a-45d4bde16ec5")
+		(uuid "ae47f04c-f8f6-4aa6-81ec-09ccf3400ff9")
 	)
 	(wire
 		(pts
@@ -1748,7 +1748,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4f1a31eb-7280-455e-ab08-e99fa871ec27")
+		(uuid "0373efb1-ec7f-4731-ab5c-4285619d608a")
 	)
 	(wire
 		(pts
@@ -1758,7 +1758,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6ab508f7-dc1f-446b-8d40-d3e53f278bf3")
+		(uuid "79f2bb71-180d-453f-b8ec-1f0e954d08f1")
 	)
 	(wire
 		(pts
@@ -1768,7 +1768,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "af7abea2-5433-4fa0-8934-fc29988bf24a")
+		(uuid "c5932db2-143c-4c25-9f67-f44e637eccff")
 	)
 	(wire
 		(pts
@@ -1778,7 +1778,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e7c97437-f04b-4d4c-afbe-9f11f62891cb")
+		(uuid "22e6bffb-9dcc-4827-ad47-f6c42b477db8")
 	)
 	(wire
 		(pts
@@ -1788,7 +1788,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d100ee91-d30f-47b7-b3c0-6429b8f18632")
+		(uuid "433d6b8d-19d6-4c4c-a5bc-2968a823d94c")
 	)
 	(wire
 		(pts
@@ -1798,7 +1798,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "22c6c234-e301-436b-a114-3e18d03e002c")
+		(uuid "9dc816a0-36a5-47a2-ba9b-139de74a8401")
 	)
 	(label "01_A"
 		(at 40.64 30.48 0)
@@ -1808,7 +1808,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "ff192a27-3442-4f73-be36-2aac831c6dec")
+		(uuid "b0aaf5fe-765a-4842-a42c-3fc827c785ae")
 	)
 	(label "01_B"
 		(at 40.64 81.28 0)
@@ -1818,7 +1818,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "5b2b4075-0b21-4899-84c6-93756f4c8088")
+		(uuid "91f180f0-945a-4ac9-afb3-5791f8fbbc25")
 	)
 	(label "02_A"
 		(at 93.98 30.48 0)
@@ -1828,7 +1828,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "91c4d50f-a538-4fd2-a016-4bc6e79d96d1")
+		(uuid "2a216218-826e-495c-9348-f0fa810a19a6")
 	)
 	(label "02_B"
 		(at 93.98 81.28 0)
@@ -1838,7 +1838,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "d456720e-ca17-4c4a-87a6-6698f4170b8f")
+		(uuid "9ba05955-72df-447e-9c62-30a6795df62b")
 	)
 	(label "02_N1"
 		(at 104.14 55.88 0)
@@ -1848,7 +1848,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "f4b351f8-5938-428b-9fb3-924e1a0847a9")
+		(uuid "43056e55-9f5a-4c12-890c-65764ecd13b1")
 	)
 	(label "03_A"
 		(at 147.32 30.48 0)
@@ -1858,7 +1858,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "8f04efe1-ad7d-417a-865b-1176b7eef7fc")
+		(uuid "ad9b3ac3-4bc8-4f77-94f0-6ced57f4189e")
 	)
 	(label "03_B"
 		(at 147.32 81.28 0)
@@ -1868,7 +1868,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "803e9c8f-5ef9-40c8-aa84-86c02ddb0313")
+		(uuid "ea41032c-142b-476b-ac03-6c099ff08dab")
 	)
 	(label "03_N1"
 		(at 152.4 55.88 0)
@@ -1878,7 +1878,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "cbc3e7e9-873b-420c-9cc5-d1e0e47ef09a")
+		(uuid "c2dae68a-1029-47c8-9744-4e8a7dd4fa8b")
 	)
 	(label "04_A"
 		(at 200.66 30.48 0)
@@ -1888,7 +1888,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "bacd2838-0069-42c9-8cee-bce1a82babfa")
+		(uuid "94088ad2-768d-418c-95b7-cd4e85607795")
 	)
 	(label "04_B"
 		(at 200.66 81.28 0)
@@ -1898,7 +1898,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "68505b46-fb40-4e8f-92f2-97c41b4bfcd7")
+		(uuid "27d689bf-287c-42e2-8e3b-c2c7c8e0f1bb")
 	)
 	(label "04_N1"
 		(at 205.74 50.8 0)
@@ -1908,7 +1908,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "8d5cbc59-2ce9-46bc-9f7d-a4ff78187038")
+		(uuid "d7b830df-bd89-4216-a706-76e8bd0c38f7")
 	)
 	(label "04_N2"
 		(at 205.74 63.5 0)
@@ -1918,7 +1918,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "9e5fb58d-fbdd-4891-8f47-8357c5ac7dad")
+		(uuid "77072fa1-960c-4812-bef1-00cfc387a537")
 	)
 	(label "05_A"
 		(at 254 30.48 0)
@@ -1928,7 +1928,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "9885f86f-d8be-45b3-b69c-b26c14881d2c")
+		(uuid "cbfd76a7-25d8-45b0-88e7-1b5bf8d1c75b")
 	)
 	(label "05_B"
 		(at 254 81.28 0)
@@ -1938,7 +1938,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "c42b430a-577d-42ed-a4d6-54e1966659d5")
+		(uuid "8b19211b-674d-49f8-8769-9644750ee9ab")
 	)
 	(label "05_N1"
 		(at 254 55.88 0)
@@ -1948,7 +1948,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "5ee94a62-f0e3-4f54-938a-7112a4f892b4")
+		(uuid "4c8cc5f2-1e5d-4f39-bce5-ae8a24dff810")
 	)
 	(label "06_A"
 		(at 40.64 101.6 0)
@@ -1958,7 +1958,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "1c860bdf-aa80-4c1e-bec1-13236f547d3f")
+		(uuid "6ce50ec4-db3d-43dc-b126-0927f4b68f98")
 	)
 	(label "06_B"
 		(at 40.64 152.4 0)
@@ -1968,7 +1968,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "97575f50-8610-41a6-8fce-624fe28a79c9")
+		(uuid "89c8dc95-9572-467e-b818-c02fede62630")
 	)
 	(label "06_N1"
 		(at 35.56 127 0)
@@ -1978,7 +1978,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "ae18b01c-74fd-487d-856f-55d87520eea5")
+		(uuid "bf255f57-e4b7-4861-8db5-63d7079dee77")
 	)
 	(label "06_N2"
 		(at 45.72 127 0)
@@ -1988,7 +1988,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "7b0e2f74-d56c-47fc-955c-6bc5157ecb07")
+		(uuid "d681d6c7-0d06-483f-a8cb-3eee01e40617")
 	)
 	(label "07_A"
 		(at 93.98 101.6 0)
@@ -1998,7 +1998,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "85750768-833f-4be8-acfa-e1e7bee1e92c")
+		(uuid "3eed5b38-724e-4598-8d83-b3f0ffc64fa8")
 	)
 	(label "07_B"
 		(at 93.98 152.4 0)
@@ -2008,7 +2008,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "579005c9-1527-4380-b5ef-c107d8cd4de9")
+		(uuid "b047593a-8d70-487c-8489-e13fead29926")
 	)
 	(label "07_N1"
 		(at 88.9 127 0)
@@ -2018,7 +2018,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "9f1d7edb-aa61-4f0c-821d-6f5bd7535648")
+		(uuid "63aa73b5-08dc-4e40-902b-06d7a8193e48")
 	)
 	(label "08_A"
 		(at 147.32 101.6 0)
@@ -2028,7 +2028,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "ddc7d7ab-e986-4ddb-ab0c-e4384041969e")
+		(uuid "1c6c9955-b586-451a-a400-6335ecd3d3a6")
 	)
 	(label "08_B"
 		(at 147.32 152.4 0)
@@ -2038,7 +2038,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "6b86d8bf-b21e-485a-9e79-fbcf5a9d34ac")
+		(uuid "dea55135-b437-4af0-a1e5-54379dfe755e")
 	)
 	(label "08_N1"
 		(at 147.32 114.3 0)
@@ -2048,7 +2048,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "95340b2f-8769-4714-acbf-5e51135af65a")
+		(uuid "df8525ee-d524-426a-816a-261c299443f1")
 	)
 	(label "08_N2"
 		(at 142.24 129.54 0)
@@ -2058,7 +2058,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "06fb4041-69cb-4b83-b382-3f79cb5789f6")
+		(uuid "b11b700c-a23f-490b-ac79-8f5b5d0b71f6")
 	)
 	(label "09_A"
 		(at 200.66 101.6 0)
@@ -2068,7 +2068,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "ff87f7d2-0c83-4aeb-a60a-f7c1c561386b")
+		(uuid "75a1880f-e828-47d3-8b20-414d936e55e8")
 	)
 	(label "09_B"
 		(at 200.66 152.4 0)
@@ -2078,7 +2078,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "9f413181-63de-4756-9096-47d023725336")
+		(uuid "d64c554b-5b8f-49f5-b63d-157e6ed9a240")
 	)
 	(label "09_N1"
 		(at 200.66 114.3 0)
@@ -2088,7 +2088,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "ef817f11-9194-4770-9a17-603900628e3c")
+		(uuid "0ad95bdb-bc43-47b2-9300-28e86b902352")
 	)
 	(label "09_N2"
 		(at 200.66 127 0)
@@ -2098,7 +2098,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "fff9fdff-5db6-4a93-8282-59c532eb4148")
+		(uuid "b8ba9d61-0afa-4053-bf10-a8789bee11d5")
 	)
 	(label "10_A"
 		(at 254 101.6 0)
@@ -2108,7 +2108,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "0e492f5e-d610-4325-906c-4392100d9864")
+		(uuid "a0c676d8-f765-430f-924d-7d369c425db0")
 	)
 	(label "10_B"
 		(at 254 152.4 0)
@@ -2118,7 +2118,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "5da88e7d-f21f-44e7-ab16-53c34a5b6e51")
+		(uuid "3d9951df-3ed8-4134-87df-1bf05a3d72eb")
 	)
 	(label "10_N1"
 		(at 254 114.3 0)
@@ -2128,7 +2128,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "7be226d5-6245-41db-a9a9-de563332ea1d")
+		(uuid "a748edcf-729e-46a3-bff4-a81d162e9b41")
 	)
 	(label "10_N2"
 		(at 254 127 0)
@@ -2138,7 +2138,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "3a792650-174c-4f28-bf0d-887cb79604f0")
+		(uuid "75bdd5fc-40da-43a2-aa08-1f4a9e718502")
 	)
 	(label "10_N3"
 		(at 254 139.7 0)
@@ -2148,9 +2148,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "cc4133c4-7d70-4543-abe7-1f3b7fcee121")
+		(uuid "dd11289f-daf9-4571-824a-ec671dd329d6")
 	)
-	(text "01. R∥R∥R∥R"
+	(text "01. Z∥Z∥Z∥Z"
 		(exclude_from_sim no)
 		(at 12.7 20.32 0)
 		(effects
@@ -2159,9 +2159,9 @@
 			)
 			(justify left)
 		)
-		(uuid "2ebb9849-6509-4051-81e3-9d3e6864c85f")
+		(uuid "15c8daf6-8fb8-422c-b209-d2d0e4567254")
 	)
-	(text "02. R∥R∥(R+R)"
+	(text "02. Z∥Z∥(Z+Z)"
 		(exclude_from_sim no)
 		(at 66.04 20.32 0)
 		(effects
@@ -2170,9 +2170,9 @@
 			)
 			(justify left)
 		)
-		(uuid "1ec953f4-8c85-4bf1-8a17-037749f26ac1")
+		(uuid "bd70b11c-136c-4343-baee-3b093f748ff3")
 	)
-	(text "03. R∥((R∥R)+R)"
+	(text "03. Z∥((Z∥Z)+Z)"
 		(exclude_from_sim no)
 		(at 119.38 20.32 0)
 		(effects
@@ -2181,9 +2181,9 @@
 			)
 			(justify left)
 		)
-		(uuid "e0f17cfb-3855-422a-96da-f7613460cbd5")
+		(uuid "ecf54d63-a2a2-4bc3-8af6-bd46f55fd889")
 	)
-	(text "04. R∥(R+R+R)"
+	(text "04. Z∥(Z+Z+Z)"
 		(exclude_from_sim no)
 		(at 172.72 20.32 0)
 		(effects
@@ -2192,9 +2192,9 @@
 			)
 			(justify left)
 		)
-		(uuid "ecc2f3a0-46cf-4dcb-a695-071becca3428")
+		(uuid "695d6219-578c-4e96-b2d1-2c9054d0c04f")
 	)
-	(text "05. (R∥R)+(R∥R)"
+	(text "05. (Z∥Z)+(Z∥Z)"
 		(exclude_from_sim no)
 		(at 226.06 20.32 0)
 		(effects
@@ -2203,9 +2203,9 @@
 			)
 			(justify left)
 		)
-		(uuid "50d134f9-bf76-401d-a156-2cb823176872")
+		(uuid "ddc7a154-07aa-4db9-858f-8208f560f6c9")
 	)
-	(text "06. (R+R)∥(R+R)"
+	(text "06. (Z+Z)∥(Z+Z)"
 		(exclude_from_sim no)
 		(at 12.7 91.44 0)
 		(effects
@@ -2214,9 +2214,9 @@
 			)
 			(justify left)
 		)
-		(uuid "8fe42e3f-a093-4473-b089-6b69242ce80d")
+		(uuid "866f1cf4-7e4d-4f06-97c9-b30dfa968aea")
 	)
-	(text "07. R+(R∥R∥R)"
+	(text "07. Z+(Z∥Z∥Z)"
 		(exclude_from_sim no)
 		(at 66.04 91.44 0)
 		(effects
@@ -2225,9 +2225,9 @@
 			)
 			(justify left)
 		)
-		(uuid "b7af08ef-2f9a-4eac-bb37-fce976b21369")
+		(uuid "d8d5e4a9-a1bb-4f40-b3b0-b656ade9d8a5")
 	)
-	(text "08. R+((R+R)∥R)"
+	(text "08. Z+((Z+Z)∥Z)"
 		(exclude_from_sim no)
 		(at 119.38 91.44 0)
 		(effects
@@ -2236,9 +2236,9 @@
 			)
 			(justify left)
 		)
-		(uuid "b2e78a2d-eb61-4025-abed-cc35de3b87bf")
+		(uuid "cb4baa7f-2b87-4044-9ae6-efbcb517c200")
 	)
-	(text "09. R+R+(R∥R)"
+	(text "09. Z+Z+(Z∥Z)"
 		(exclude_from_sim no)
 		(at 172.72 91.44 0)
 		(effects
@@ -2247,9 +2247,9 @@
 			)
 			(justify left)
 		)
-		(uuid "ebf28dae-3464-4ff1-b3da-119f21805f24")
+		(uuid "ab71bfcb-ab59-49f7-8008-54eb3349535e")
 	)
-	(text "10. R+R+R+R"
+	(text "10. Z+Z+Z+Z"
 		(exclude_from_sim no)
 		(at 226.06 91.44 0)
 		(effects
@@ -2258,9 +2258,9 @@
 			)
 			(justify left)
 		)
-		(uuid "e6bb20ee-8b2c-4786-b485-59c65a157e0a")
+		(uuid "1d798f68-fb4c-4fe8-8870-a796f891fc90")
 	)
-	(text "cuatrera\n4 resistencias por topología\n+ = serie, ∥ = paralelo\nA, B = terminales externos; N1, N2, N3 = nodos internos"
+	(text "cuatrera\n4 componentes Z por topología (resistencias o condensadores)\n+ = serie, ∥ = paralelo\nresistencias: en serie se suman; condensadores: en paralelo se suman\nA, B = terminales externos; N1, N2, N3 = nodos internos"
 		(exclude_from_sim no)
 		(at 15.24 177.8 0)
 		(effects
@@ -2269,7 +2269,7 @@
 			)
 			(justify left)
 		)
-		(uuid "80152756-a830-48dd-ba3a-89acfb96d753")
+		(uuid "1ed8e40c-fb1b-4b43-946b-521efb1a4b76")
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -2281,8 +2281,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "b78969e6-6ac3-47de-9cdc-2db9b22c07f0")
-		(property "Reference" "R1"
+		(uuid "6ea21a22-6b19-41c6-9b44-c0df5def000b")
+		(property "Reference" "Z1"
 			(at 27.305 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2293,7 +2293,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 27.305 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2304,7 +2304,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 25.4 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -2326,7 +2326,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 25.4 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -2338,15 +2338,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "9c1403ef-a808-44bd-b55f-c3fa26dd425f")
+			(uuid "9c3abba0-855e-473f-9d4e-834aa18e12c7")
 		)
 		(pin "2"
-			(uuid "0d8dc9ec-01f2-473c-9310-4ad091bb7378")
+			(uuid "e85a2559-67e4-4c56-b537-8000cb085c41")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R1")
+					(reference "Z1")
 					(unit 1)
 				)
 			)
@@ -2362,8 +2362,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "3e59b5b8-75f4-41f5-b06a-a226f7b0c4d4")
-		(property "Reference" "R2"
+		(uuid "95d4a824-b57c-402f-a448-18a881045544")
+		(property "Reference" "Z2"
 			(at 37.465 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2374,7 +2374,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 37.465 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2385,7 +2385,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 35.56 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -2407,7 +2407,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 35.56 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -2419,15 +2419,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "65c29c89-5349-4250-8d22-3819fae6e560")
+			(uuid "277b0bd3-95de-49a3-be87-9177fade5b3b")
 		)
 		(pin "2"
-			(uuid "011729d7-7314-47ba-862b-c1cf6b8fcea4")
+			(uuid "0f1e6bb1-93d6-4a6b-8890-cff5e0df7c24")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R2")
+					(reference "Z2")
 					(unit 1)
 				)
 			)
@@ -2443,8 +2443,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "4e219261-6f19-468c-ae48-0f409ec23814")
-		(property "Reference" "R3"
+		(uuid "56be60da-fd97-449f-978c-824ad04a4ea1")
+		(property "Reference" "Z3"
 			(at 47.625 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2455,7 +2455,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 47.625 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2466,7 +2466,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 45.72 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -2488,7 +2488,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 45.72 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -2500,15 +2500,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "6be555ba-1755-455a-a92f-6eae0d50b6ef")
+			(uuid "d6690aaa-9eac-4855-ab37-544d2eaff625")
 		)
 		(pin "2"
-			(uuid "acf88fda-9275-4718-82a4-b9cbf4c0d677")
+			(uuid "3cf2d0f4-056a-4d05-abc8-2f74e4077af1")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R3")
+					(reference "Z3")
 					(unit 1)
 				)
 			)
@@ -2524,8 +2524,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "e68ca18f-e8b9-443e-9736-5c76cd056284")
-		(property "Reference" "R4"
+		(uuid "b1c4e353-e7ff-448a-8dc1-bbfa3a7ab31b")
+		(property "Reference" "Z4"
 			(at 57.785 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2536,7 +2536,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 57.785 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2547,7 +2547,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 55.88 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -2569,7 +2569,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 55.88 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -2581,15 +2581,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "3084d6b8-59ce-4c18-97e5-8ddfb8ff498a")
+			(uuid "eb67a24f-5f01-452a-b372-d213b69cc21b")
 		)
 		(pin "2"
-			(uuid "b08141e8-e705-4078-bbdb-c111d5351727")
+			(uuid "e31149aa-cef5-4000-a780-4edcb1877124")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R4")
+					(reference "Z4")
 					(unit 1)
 				)
 			)
@@ -2605,7 +2605,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "955e1577-fcca-4b4b-b75e-bba6054820f6")
+		(uuid "deebb16c-7664-475a-a4bf-88e5cdcb05d3")
 		(property "Reference" "J1"
 			(at 43.815 24.13 90)
 			(show_name no)
@@ -2662,7 +2662,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "359eed85-4d8e-44c5-a07d-7057249719eb")
+			(uuid "fa1b2413-2dad-4dbf-bc21-69cbacc66b11")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
@@ -2683,7 +2683,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "925cf777-10fc-4b3a-823e-7553f19d6e07")
+		(uuid "e952f1eb-19c2-4b02-8933-1b11e77e8b21")
 		(property "Reference" "J2"
 			(at 43.815 85.09 90)
 			(show_name no)
@@ -2740,7 +2740,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "ae2cc989-e612-4057-866d-528b92ddc63e")
+			(uuid "12950130-4159-49e2-8832-4cf3cf3a92fe")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
@@ -2761,8 +2761,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "8a23783b-f7eb-4a8f-a7e2-341ee57a6d23")
-		(property "Reference" "R5"
+		(uuid "d33529b0-52a9-4aab-86af-f9a00fc215c9")
+		(property "Reference" "Z5"
 			(at 85.725 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2773,7 +2773,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 85.725 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2784,7 +2784,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 83.82 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -2806,7 +2806,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 83.82 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -2818,15 +2818,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "09bd3072-7a47-4840-8ab9-6f8c6d6bb53b")
+			(uuid "44e6a4b4-91bb-4a03-bccf-86e107ff6b2c")
 		)
 		(pin "2"
-			(uuid "33608090-f8fe-4f9f-bda6-45895667105c")
+			(uuid "9e23f0ce-87d1-455d-8ec9-698db5226598")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R5")
+					(reference "Z5")
 					(unit 1)
 				)
 			)
@@ -2842,8 +2842,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "cb95ed24-4dd8-442c-8aed-7c415a820d4c")
-		(property "Reference" "R6"
+		(uuid "ad37d152-2e63-4940-b8e3-25a3bc01b067")
+		(property "Reference" "Z6"
 			(at 95.885 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2854,7 +2854,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 95.885 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2865,7 +2865,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 93.98 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -2887,7 +2887,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 93.98 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -2899,15 +2899,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "ffed4d90-2c49-4773-8c62-0d1354335502")
+			(uuid "72c075b1-897e-4385-b653-139f06db59dd")
 		)
 		(pin "2"
-			(uuid "97e1746b-8f7f-481e-904a-eff7da089136")
+			(uuid "7901d005-cbc3-4140-9005-cac9c2ebbbc9")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R6")
+					(reference "Z6")
 					(unit 1)
 				)
 			)
@@ -2923,8 +2923,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "8c925968-edc4-4df9-9673-e98689228a31")
-		(property "Reference" "R7"
+		(uuid "8fb95ace-a63c-422c-9aa5-7f47e5c1af31")
+		(property "Reference" "Z7"
 			(at 106.045 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2935,7 +2935,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 106.045 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2946,7 +2946,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 104.14 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -2968,7 +2968,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 104.14 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -2980,15 +2980,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "1a0789cf-17de-4aaf-8626-74b6b79f6431")
+			(uuid "ee95232f-86de-44ab-9680-47d3a2e7708e")
 		)
 		(pin "2"
-			(uuid "52aee6a3-9df6-417c-8fe8-194fbef2daa0")
+			(uuid "732d9771-f316-41b1-adef-ff02d604aa48")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R7")
+					(reference "Z7")
 					(unit 1)
 				)
 			)
@@ -3004,8 +3004,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "fba3f85d-deab-4805-8b9c-fbbeaaae7387")
-		(property "Reference" "R8"
+		(uuid "cd9461a9-d283-44a7-8ae4-f57d36da2d1e")
+		(property "Reference" "Z8"
 			(at 106.045 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3016,7 +3016,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 106.045 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3027,7 +3027,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 104.14 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -3049,7 +3049,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 104.14 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -3061,15 +3061,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "5de5c82d-9da0-48e2-bc3b-da7b27353de7")
+			(uuid "cab1b17c-e98b-4bb2-83a1-8a1096560b4a")
 		)
 		(pin "2"
-			(uuid "cd7a87c4-bb2f-4996-bf38-3b00f7651a8d")
+			(uuid "977c3dc1-8297-4301-ad4e-b9b2c7099ca9")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R8")
+					(reference "Z8")
 					(unit 1)
 				)
 			)
@@ -3085,7 +3085,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "11c86aa3-0756-4d9f-b0a9-2f9f62106c2b")
+		(uuid "93ec482b-9caf-47b7-b733-32773b2ab44b")
 		(property "Reference" "J3"
 			(at 97.155 24.13 90)
 			(show_name no)
@@ -3142,7 +3142,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "2a4b15f7-f987-4852-b31b-d945e2f00397")
+			(uuid "56d34c99-7108-4760-bddd-4ebe25c3c290")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
@@ -3163,7 +3163,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "2ef80c24-29fa-41f0-bce6-42ef422015cd")
+		(uuid "0813537a-6299-4d72-82d8-d8c29bb4fe55")
 		(property "Reference" "J4"
 			(at 97.155 85.09 90)
 			(show_name no)
@@ -3220,7 +3220,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "c410252f-3214-47ea-9576-61adfe5c9b06")
+			(uuid "5637cf0b-7340-4a6c-8dec-17ff64cbf54f")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
@@ -3241,8 +3241,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "f71bc78c-bf7e-4b36-9644-6deb287c20d4")
-		(property "Reference" "R9"
+		(uuid "fb9b2008-e5f4-41c4-ad9d-254186e89828")
+		(property "Reference" "Z9"
 			(at 139.065 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3253,7 +3253,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 139.065 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3264,7 +3264,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 137.16 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3286,7 +3286,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 137.16 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3298,15 +3298,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "b0d24df0-c8aa-404b-b7c7-2131447701aa")
+			(uuid "78243115-e5d0-483a-bd2f-b90fa1be296a")
 		)
 		(pin "2"
-			(uuid "91d1258c-edde-43c9-9bd7-127940f3e15f")
+			(uuid "f57de51b-c906-41de-b391-3ec6f5c9a31b")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R9")
+					(reference "Z9")
 					(unit 1)
 				)
 			)
@@ -3322,8 +3322,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "886312c6-7d1a-42d4-81e7-92388176ba52")
-		(property "Reference" "R10"
+		(uuid "6c46c377-6642-4796-9369-b75ba082ec69")
+		(property "Reference" "Z10"
 			(at 149.225 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3334,7 +3334,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 149.225 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3345,7 +3345,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 147.32 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -3367,7 +3367,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 147.32 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -3379,15 +3379,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "00a19e74-3175-49c1-83ce-23ad1db70bef")
+			(uuid "8a390cd1-e781-4c33-86f7-9d0f823d8bfd")
 		)
 		(pin "2"
-			(uuid "450ab4e7-1911-4c2d-83c8-3642a241517f")
+			(uuid "dd5049ff-c4b1-45b5-8015-4031c13b088e")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R10")
+					(reference "Z10")
 					(unit 1)
 				)
 			)
@@ -3403,8 +3403,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "401aff05-25a7-4962-b979-60332076fa88")
-		(property "Reference" "R11"
+		(uuid "862b72f1-eddb-43cd-bf7d-f578b45a3c5c")
+		(property "Reference" "Z11"
 			(at 159.385 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3415,7 +3415,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 159.385 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3426,7 +3426,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 157.48 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -3448,7 +3448,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 157.48 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -3460,15 +3460,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "e47744b1-6a96-43e8-8e19-81780e2b3aa1")
+			(uuid "7f1c9b5b-2519-4d8f-81df-079641d3a167")
 		)
 		(pin "2"
-			(uuid "e26fb38e-079f-4e40-81d8-f16aeb017346")
+			(uuid "30a26a0f-abaa-45da-b6f9-8319589dc813")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R11")
+					(reference "Z11")
 					(unit 1)
 				)
 			)
@@ -3484,8 +3484,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "062f9bb3-3056-424f-b137-519e02362661")
-		(property "Reference" "R12"
+		(uuid "5faf821c-dab1-47cc-851e-2966bc56ad48")
+		(property "Reference" "Z12"
 			(at 154.305 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3496,7 +3496,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 154.305 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3507,7 +3507,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 152.4 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -3529,7 +3529,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 152.4 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -3541,15 +3541,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "095a7305-638b-465d-bb3b-ac59c2f9c5b2")
+			(uuid "460365d5-254a-441c-9505-80450422c734")
 		)
 		(pin "2"
-			(uuid "da11e977-5fe0-4f39-bb1f-b716a8564951")
+			(uuid "4e136125-0fb7-428b-bbe6-daa35765a793")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R12")
+					(reference "Z12")
 					(unit 1)
 				)
 			)
@@ -3565,7 +3565,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "4128c849-8b1a-4292-a561-5d6e327da813")
+		(uuid "6fd628a9-e117-4d04-aab0-f6305c519236")
 		(property "Reference" "J5"
 			(at 150.495 24.13 90)
 			(show_name no)
@@ -3622,7 +3622,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "94c3d0a4-d60b-49ad-855c-abb7e2cedfa5")
+			(uuid "96643bff-6b04-4828-979e-a2449dbf9661")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
@@ -3643,7 +3643,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "facd6a82-30c0-4020-b0e9-a6acf5c4a646")
+		(uuid "7fd958c1-b0b3-4b4a-a75b-6c8b44f015df")
 		(property "Reference" "J6"
 			(at 150.495 85.09 90)
 			(show_name no)
@@ -3700,7 +3700,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "c3b46d06-9263-4ab7-a4d5-8799a4466391")
+			(uuid "5f7c748c-dadf-4e45-8145-8fa7d9133f4a")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
@@ -3721,8 +3721,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "1e87c7c5-0933-429e-9299-ee132536cade")
-		(property "Reference" "R13"
+		(uuid "f5533d86-a256-4bc5-88ab-e862cfb26c68")
+		(property "Reference" "Z13"
 			(at 197.485 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3733,7 +3733,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 197.485 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3744,7 +3744,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 195.58 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3766,7 +3766,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 195.58 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3778,15 +3778,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "6fb57546-d59e-4c66-8e61-64fcae3386d4")
+			(uuid "61c4da40-c13b-42af-ad40-7f3c1450d582")
 		)
 		(pin "2"
-			(uuid "a254e996-0c8a-4440-900c-ef741aafde69")
+			(uuid "8be73239-eaa7-47bd-b9cd-44bc2ff3fa7c")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R13")
+					(reference "Z13")
 					(unit 1)
 				)
 			)
@@ -3802,8 +3802,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "d856bc30-d554-4263-88db-3632db23fbce")
-		(property "Reference" "R14"
+		(uuid "13ca5bdc-0778-4e2a-94aa-33ffc89dc869")
+		(property "Reference" "Z14"
 			(at 207.645 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3814,7 +3814,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 207.645 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3825,7 +3825,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 205.74 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -3847,7 +3847,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 205.74 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -3859,15 +3859,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "3caaf713-781f-40e3-b495-b1bb72407c21")
+			(uuid "63f254ad-07b7-4a11-bba0-2cf097cd62d8")
 		)
 		(pin "2"
-			(uuid "818b2841-ed0a-4755-b16c-d5feab75d04d")
+			(uuid "64a2079d-e85e-4457-9489-bd771f673bf3")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R14")
+					(reference "Z14")
 					(unit 1)
 				)
 			)
@@ -3883,8 +3883,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "9b739c56-c1ea-4d18-a2ae-06c559f14b1b")
-		(property "Reference" "R15"
+		(uuid "9e76a7fd-c641-4983-833b-3438aac286a3")
+		(property "Reference" "Z15"
 			(at 207.645 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3895,7 +3895,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 207.645 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3906,7 +3906,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 205.74 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -3928,7 +3928,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 205.74 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -3940,15 +3940,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "13fface8-24ae-4d99-a7ee-b524bc8c5e5c")
+			(uuid "af103674-4883-472f-b538-2d1732a3bb5a")
 		)
 		(pin "2"
-			(uuid "707f459f-edbf-40f0-a661-ea2ade5d26b7")
+			(uuid "c299a936-d14f-475d-9e13-d6db897b1806")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R15")
+					(reference "Z15")
 					(unit 1)
 				)
 			)
@@ -3964,8 +3964,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "82289de0-e911-449d-90d5-dbd593b14931")
-		(property "Reference" "R16"
+		(uuid "2c7fcecc-8700-445d-b2c2-173134fbc36f")
+		(property "Reference" "Z16"
 			(at 207.645 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3976,7 +3976,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 207.645 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3987,7 +3987,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 205.74 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -4009,7 +4009,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 205.74 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -4021,15 +4021,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "76d2a166-8fd4-4b71-98ce-c72f539cb577")
+			(uuid "d8807b65-3f46-4328-8259-9638f5fc1ad4")
 		)
 		(pin "2"
-			(uuid "df312962-3a95-4096-b67a-551436bbe77c")
+			(uuid "f3b890d9-9216-4dff-89b9-86064e2371d6")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R16")
+					(reference "Z16")
 					(unit 1)
 				)
 			)
@@ -4045,7 +4045,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "d3c2e26c-a5e1-4361-a5ce-b55d66b89c35")
+		(uuid "721ad0ab-532d-4744-9290-a6306252849c")
 		(property "Reference" "J7"
 			(at 203.835 24.13 90)
 			(show_name no)
@@ -4102,7 +4102,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "a5e06b93-f263-4263-8f4b-4c4993fda027")
+			(uuid "5ac38b97-2f4c-476c-a17b-d3655db044ab")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
@@ -4123,7 +4123,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "b27ae269-ae47-4fe6-8620-55473bf07016")
+		(uuid "6b5dda7b-eacb-4d22-9d9b-b5e71128f667")
 		(property "Reference" "J8"
 			(at 203.835 85.09 90)
 			(show_name no)
@@ -4180,7 +4180,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "aeed2b4c-ddef-41a2-874b-94ad6bd00197")
+			(uuid "1d350714-e555-4daa-8398-b81767dd11eb")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
@@ -4201,8 +4201,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "f4648093-31c7-4021-bb8a-4d1fa213af16")
-		(property "Reference" "R17"
+		(uuid "f0573d37-d498-4d06-8095-09564788d9b1")
+		(property "Reference" "Z17"
 			(at 250.825 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4213,7 +4213,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 250.825 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4224,7 +4224,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 248.92 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -4246,7 +4246,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 248.92 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -4258,15 +4258,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "717fdad5-4a49-4b28-8faa-93681981e6aa")
+			(uuid "01ad2da6-7b5b-43da-8094-5eb63b85d5db")
 		)
 		(pin "2"
-			(uuid "024ad4a2-69d1-43a4-bcc8-709b64dc946d")
+			(uuid "bd809808-5d1a-4bb7-9c43-4515ffbd490c")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R17")
+					(reference "Z17")
 					(unit 1)
 				)
 			)
@@ -4282,8 +4282,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "f27020a9-7a38-4b86-b5aa-48e5efb527e4")
-		(property "Reference" "R18"
+		(uuid "11b723f3-f8f6-4da4-98d6-8d3b890d5353")
+		(property "Reference" "Z18"
 			(at 260.985 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4294,7 +4294,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 260.985 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4305,7 +4305,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 259.08 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -4327,7 +4327,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 259.08 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -4339,15 +4339,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "674aec11-96e4-46f4-ba4e-b40027d5db99")
+			(uuid "c7b20a94-5995-460a-90fd-8fd5f6c2389d")
 		)
 		(pin "2"
-			(uuid "c3ca55f5-a862-4f3e-93ee-af138c7b0ac5")
+			(uuid "438031bb-944e-4731-bbe0-3212f6070292")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R18")
+					(reference "Z18")
 					(unit 1)
 				)
 			)
@@ -4363,8 +4363,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "3f048425-4612-40e1-b31e-cd89fe039b2c")
-		(property "Reference" "R19"
+		(uuid "88150dbe-285a-4dda-ae22-c2e20ee54c1d")
+		(property "Reference" "Z19"
 			(at 250.825 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4375,7 +4375,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 250.825 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4386,7 +4386,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 248.92 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4408,7 +4408,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 248.92 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4420,15 +4420,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "12295061-1cbd-4f55-b2b1-d9da3a32b2d6")
+			(uuid "d8a55944-0fe7-4d08-8e9e-b38e784e6c11")
 		)
 		(pin "2"
-			(uuid "369a259d-380c-410b-a963-f68e650535a4")
+			(uuid "df852317-1c5e-4e35-a22e-1b5c93efe888")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R19")
+					(reference "Z19")
 					(unit 1)
 				)
 			)
@@ -4444,8 +4444,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "ebe303c8-abd6-4ec5-bdb9-e13e29c21c38")
-		(property "Reference" "R20"
+		(uuid "3b38426f-f4c2-4997-897c-2af34b8b7da4")
+		(property "Reference" "Z20"
 			(at 260.985 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4456,7 +4456,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 260.985 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4467,7 +4467,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 259.08 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4489,7 +4489,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 259.08 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4501,15 +4501,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "cc01c016-5513-46f1-ab36-d915b72ab2df")
+			(uuid "d7d55907-bc5d-4506-9168-0516d77f1b10")
 		)
 		(pin "2"
-			(uuid "fbb0e307-a4d4-4f9e-9463-6a9fe231cd1a")
+			(uuid "2498ee0c-3e66-45bd-a368-21078c11688d")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R20")
+					(reference "Z20")
 					(unit 1)
 				)
 			)
@@ -4525,7 +4525,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "b4b298ee-d7e6-46aa-97ee-bbffcc1f78ff")
+		(uuid "c1db9716-614d-4a45-bb9b-708357cdefc5")
 		(property "Reference" "J9"
 			(at 257.175 24.13 90)
 			(show_name no)
@@ -4582,7 +4582,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "bd3a9db7-facb-46fb-940a-42fe25335447")
+			(uuid "a1459be0-e1cd-4ecf-824f-2bffbbd97549")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
@@ -4603,7 +4603,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "f36240c3-34cf-4750-a84d-eb4181dc0158")
+		(uuid "00b3a88c-2ffb-4be0-b2e1-1755ad1edc56")
 		(property "Reference" "J10"
 			(at 257.175 85.09 90)
 			(show_name no)
@@ -4660,7 +4660,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "7a5d2891-74c7-436a-913b-3da51874cfc5")
+			(uuid "ce13c2d7-c1cf-4603-bb48-d0238eb53db4")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
@@ -4681,8 +4681,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "4c0391a8-82d1-441d-b7e1-7fb42530b43a")
-		(property "Reference" "R21"
+		(uuid "ba61c3e7-2c4b-4f88-a96b-83ed74681bac")
+		(property "Reference" "Z21"
 			(at 37.465 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4693,7 +4693,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 37.465 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4704,7 +4704,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 35.56 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -4726,7 +4726,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 35.56 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -4738,15 +4738,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "15e6e2ca-c653-4473-ad96-cc5eef10c84a")
+			(uuid "e9b36d5b-2e03-429f-bc7f-ef9f8cd3a90e")
 		)
 		(pin "2"
-			(uuid "27ab3e5a-aef6-496e-93bd-d66e565ad6c5")
+			(uuid "3dd55e52-84b7-4bdd-a5bc-54bb9f7cc327")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R21")
+					(reference "Z21")
 					(unit 1)
 				)
 			)
@@ -4762,8 +4762,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "eb0e2bb2-121f-4377-ace9-f65dcb0d2208")
-		(property "Reference" "R22"
+		(uuid "7ce34496-5227-4d54-90fe-8f8dfaafed75")
+		(property "Reference" "Z22"
 			(at 37.465 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4774,7 +4774,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 37.465 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4785,7 +4785,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 35.56 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -4807,7 +4807,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 35.56 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -4819,15 +4819,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "ebb9746d-ecf1-40a2-a3a4-e2e7cdf80ca9")
+			(uuid "9ac7e30d-92a6-46ec-bd8b-4cee8f1daea3")
 		)
 		(pin "2"
-			(uuid "0e204998-42c3-4e75-bca6-3e2dbe2976a0")
+			(uuid "4a899f64-7aa8-40bd-b351-f030fd987ac2")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R22")
+					(reference "Z22")
 					(unit 1)
 				)
 			)
@@ -4843,8 +4843,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "67b0adb9-3062-4057-bbd4-2b1f83d83229")
-		(property "Reference" "R23"
+		(uuid "9730607e-62d7-4820-9c14-87f5ff07a8cb")
+		(property "Reference" "Z23"
 			(at 47.625 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4855,7 +4855,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 47.625 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4866,7 +4866,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 45.72 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -4888,7 +4888,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 45.72 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -4900,15 +4900,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "7482202d-5ff2-4cb7-82ef-02f16288f9dd")
+			(uuid "7b6054e4-6445-4d59-a1ab-7f9e999eefe8")
 		)
 		(pin "2"
-			(uuid "0e938be4-44d0-47a8-ab96-781fcfb78189")
+			(uuid "adeafd18-a360-40cf-b931-a9910706a130")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R23")
+					(reference "Z23")
 					(unit 1)
 				)
 			)
@@ -4924,8 +4924,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "2c717cb9-8592-4207-970c-d80991273e90")
-		(property "Reference" "R24"
+		(uuid "2b084e52-0020-4e4b-96fd-a863ebbadb8e")
+		(property "Reference" "Z24"
 			(at 47.625 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4936,7 +4936,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 47.625 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4947,7 +4947,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 45.72 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -4969,7 +4969,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 45.72 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -4981,15 +4981,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "9f086d53-0710-4233-b2b7-17887992169a")
+			(uuid "27cb17ab-3cee-4f3f-a919-f44dc3be860e")
 		)
 		(pin "2"
-			(uuid "95bfa19c-6714-467c-86ca-5dadddfd775b")
+			(uuid "185faab4-e2a8-4a3e-bb6e-9cde77cdafa2")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R24")
+					(reference "Z24")
 					(unit 1)
 				)
 			)
@@ -5005,7 +5005,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "5ae64809-f6f8-4fc6-8724-0b98cf4fd8ed")
+		(uuid "8b8b0a64-b306-406f-8f1c-a5a844fe7cf6")
 		(property "Reference" "J11"
 			(at 43.815 95.25 90)
 			(show_name no)
@@ -5062,7 +5062,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "c3b92a31-fc49-40e6-8cb1-fb9de82b98ba")
+			(uuid "e31ddb3b-f380-4d0d-bac6-4bd12b3a1322")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
@@ -5083,7 +5083,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "3cccea1a-40fd-49f0-acd5-326910ef0af4")
+		(uuid "8664fdad-ddd0-4e99-b455-0ac3010ba435")
 		(property "Reference" "J12"
 			(at 43.815 156.21 90)
 			(show_name no)
@@ -5140,7 +5140,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "191cce4f-4646-4740-969a-74f65e44cfeb")
+			(uuid "6f9f5ea7-a048-4816-8362-c899e846ba6d")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
@@ -5161,8 +5161,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "336ff35c-8e95-4c5c-a6a6-83359bc6a426")
-		(property "Reference" "R25"
+		(uuid "cbc840b6-513d-4400-8f50-468f16443f65")
+		(property "Reference" "Z25"
 			(at 95.885 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5173,7 +5173,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 95.885 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5184,7 +5184,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 93.98 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -5206,7 +5206,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 93.98 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -5218,15 +5218,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "0acf2c3d-5ea2-436b-98a1-880a4500db44")
+			(uuid "59b80f05-49e2-4c1d-83d4-ba044a455832")
 		)
 		(pin "2"
-			(uuid "be709e51-4663-444c-8f94-1835f35edc08")
+			(uuid "e20fc525-7238-480b-b878-6ceb272927a8")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R25")
+					(reference "Z25")
 					(unit 1)
 				)
 			)
@@ -5242,8 +5242,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "364a33c4-3e43-4d73-8639-20ad2390323a")
-		(property "Reference" "R26"
+		(uuid "b159c793-a8f8-4c01-8b2a-40e936c8f3cf")
+		(property "Reference" "Z26"
 			(at 85.725 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5254,7 +5254,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 85.725 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5265,7 +5265,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 83.82 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -5287,7 +5287,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 83.82 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -5299,15 +5299,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "3685ddbd-6567-4590-9db9-428fbfee30fc")
+			(uuid "3a12215a-77cc-4669-92e1-da28936f56a9")
 		)
 		(pin "2"
-			(uuid "b65907e1-c9cc-4a64-83b7-48d738c4add1")
+			(uuid "babade9e-bc01-4296-9fd2-910155e116fc")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R26")
+					(reference "Z26")
 					(unit 1)
 				)
 			)
@@ -5323,8 +5323,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "3847ce55-8eb9-4aff-9e01-9e67b0086fef")
-		(property "Reference" "R27"
+		(uuid "670f9352-6971-4dd2-8118-8b1ed9d21bcf")
+		(property "Reference" "Z27"
 			(at 95.885 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5335,7 +5335,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 95.885 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5346,7 +5346,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 93.98 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -5368,7 +5368,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 93.98 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -5380,15 +5380,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "7979586d-db37-4cf7-8338-6d929eee6393")
+			(uuid "09201ece-057b-4cdf-aa89-ecbb9a860159")
 		)
 		(pin "2"
-			(uuid "ce6de640-ac10-483a-87be-faf64df8fbca")
+			(uuid "c6538d5d-f5e8-4588-b7c1-7855491785fe")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R27")
+					(reference "Z27")
 					(unit 1)
 				)
 			)
@@ -5404,8 +5404,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "4f57d287-1a1b-48cb-bca1-1fad72b010fa")
-		(property "Reference" "R28"
+		(uuid "be615e22-58dd-4ce4-a329-117460afecfd")
+		(property "Reference" "Z28"
 			(at 106.045 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5416,7 +5416,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 106.045 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5427,7 +5427,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 104.14 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -5449,7 +5449,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 104.14 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -5461,15 +5461,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "51d1bec1-b86b-4564-8650-04bab99f9cdd")
+			(uuid "2bbbc320-89df-4732-8552-cb7f0a4b7769")
 		)
 		(pin "2"
-			(uuid "15d27320-244f-40e0-98a6-c76f2183aa66")
+			(uuid "41a726e8-6c67-4fce-b248-0d24959e60a2")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R28")
+					(reference "Z28")
 					(unit 1)
 				)
 			)
@@ -5485,7 +5485,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "b3e8a827-c48a-4a8b-a88b-54bd3ea0ab07")
+		(uuid "b44cb083-a04c-4d73-a60a-f20d9bda38a8")
 		(property "Reference" "J13"
 			(at 97.155 95.25 90)
 			(show_name no)
@@ -5542,7 +5542,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "c6102ba8-b835-4c44-a516-9bd031cbd7c6")
+			(uuid "55453633-8189-4760-a1c1-4c01861f6729")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
@@ -5563,7 +5563,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "e2578211-a9b1-4b27-bc21-806695d983aa")
+		(uuid "08d4b4b3-1aae-4c86-89b2-e1a18fbd6ba7")
 		(property "Reference" "J14"
 			(at 97.155 156.21 90)
 			(show_name no)
@@ -5620,7 +5620,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "415cc2ae-4ada-41ae-a9a9-f46c29376245")
+			(uuid "b011eca1-0c95-4ccc-a6c9-637efb146487")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
@@ -5641,8 +5641,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "5df96e60-60b4-45fb-b089-4c3baf6bdb3a")
-		(property "Reference" "R29"
+		(uuid "e19b96d3-24c9-4a33-9c89-2ab9689904ae")
+		(property "Reference" "Z29"
 			(at 149.225 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5653,7 +5653,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 149.225 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5664,7 +5664,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 147.32 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -5686,7 +5686,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 147.32 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -5698,15 +5698,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "9dda467d-5201-4060-b8e6-c2989ff8faaa")
+			(uuid "8f56dcce-adfd-41a3-b03b-59792ff66119")
 		)
 		(pin "2"
-			(uuid "861a25c7-f9e9-43df-b756-0a95ee55d6ef")
+			(uuid "b51c6880-ec10-4dd1-9b96-cd4468420615")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R29")
+					(reference "Z29")
 					(unit 1)
 				)
 			)
@@ -5722,8 +5722,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "05600532-34ae-4c0e-815d-8ad7dcf6e934")
-		(property "Reference" "R30"
+		(uuid "8d2672ad-9627-4ff9-a091-31d1d42dd0b3")
+		(property "Reference" "Z30"
 			(at 144.145 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5734,7 +5734,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 144.145 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5745,7 +5745,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 142.24 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -5767,7 +5767,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 142.24 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -5779,15 +5779,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "0416330f-18a9-4ce8-b68f-21c2be713dd8")
+			(uuid "f6649661-ac43-47f2-8e36-f27346b7de0f")
 		)
 		(pin "2"
-			(uuid "34588cb9-33fe-4c22-94a0-a9e70bcb86d7")
+			(uuid "8f567ed6-5219-4336-a5de-488f8f5ca2a4")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R30")
+					(reference "Z30")
 					(unit 1)
 				)
 			)
@@ -5803,8 +5803,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "38e90b4b-9647-440d-b16d-b29ff567fe33")
-		(property "Reference" "R31"
+		(uuid "ae01f34e-ba7e-4616-856a-26e216d58ea1")
+		(property "Reference" "Z31"
 			(at 144.145 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5815,7 +5815,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 144.145 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5826,7 +5826,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 142.24 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -5848,7 +5848,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 142.24 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -5860,15 +5860,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "9b33b9f0-f671-41fa-b557-789bc3f9dd64")
+			(uuid "74040fbd-ad99-42af-a08b-d200ea0a9ed7")
 		)
 		(pin "2"
-			(uuid "579b693a-5328-4513-9f5b-1d0faeb882d5")
+			(uuid "b8251434-0819-4872-a007-6e62808f020f")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R31")
+					(reference "Z31")
 					(unit 1)
 				)
 			)
@@ -5884,8 +5884,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "9b1761f8-740f-4ef2-a94d-29e42f643afe")
-		(property "Reference" "R32"
+		(uuid "409c74b8-9603-4f99-8190-a930e31c4a84")
+		(property "Reference" "Z32"
 			(at 154.305 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5896,7 +5896,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 154.305 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5907,7 +5907,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 152.4 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -5929,7 +5929,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 152.4 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -5941,15 +5941,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "0680a2e5-936c-45a2-a520-ac0b38c312a6")
+			(uuid "d0b3e9db-e31e-4416-838f-80bdee7b4c51")
 		)
 		(pin "2"
-			(uuid "ebbb3e9f-0ac3-456a-9bdf-50c36a80782d")
+			(uuid "64271577-8aca-43de-88fe-035f8df9f3aa")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R32")
+					(reference "Z32")
 					(unit 1)
 				)
 			)
@@ -5965,7 +5965,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "f1a169d2-06f5-45e4-8ac4-dda53774c8ce")
+		(uuid "add1c0f5-639c-48b8-ab6c-c0a02733a5c0")
 		(property "Reference" "J15"
 			(at 150.495 95.25 90)
 			(show_name no)
@@ -6022,7 +6022,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "fbad7df1-0fef-433b-a812-bb9864392fc6")
+			(uuid "52bfbaaf-8e82-4a21-a565-60b42034fc66")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
@@ -6043,7 +6043,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "0c6afa57-13ee-439c-8d94-b6d5b4e5a256")
+		(uuid "efd35cf6-0a50-46d2-9198-e1589f1006c7")
 		(property "Reference" "J16"
 			(at 150.495 156.21 90)
 			(show_name no)
@@ -6100,7 +6100,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "c4a818f7-607a-43aa-902d-1335af87c836")
+			(uuid "1d4c9bd1-d5da-46c4-8c51-bc3d77da9f41")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
@@ -6121,8 +6121,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "dd27642d-f187-4076-8797-09035aaf5802")
-		(property "Reference" "R33"
+		(uuid "10ba3977-0100-4b2e-b259-3c0fd8190fd1")
+		(property "Reference" "Z33"
 			(at 202.565 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6133,7 +6133,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 202.565 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6144,7 +6144,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 200.66 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -6166,7 +6166,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 200.66 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -6178,15 +6178,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "9e336865-9acc-4fe4-810f-4097f23d0a3b")
+			(uuid "c143a872-7079-4b45-81f0-a416f4062cad")
 		)
 		(pin "2"
-			(uuid "851646d1-677b-455d-acce-830b069a5a83")
+			(uuid "09a75525-3f72-45cf-9c5c-ea4fa650eeed")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R33")
+					(reference "Z33")
 					(unit 1)
 				)
 			)
@@ -6202,8 +6202,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "2042f776-0341-4d84-b3e3-0bec46340881")
-		(property "Reference" "R34"
+		(uuid "b4bace2d-964d-46dc-bf7b-b23ad1fef402")
+		(property "Reference" "Z34"
 			(at 202.565 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6214,7 +6214,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 202.565 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6225,7 +6225,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 200.66 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -6247,7 +6247,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 200.66 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -6259,15 +6259,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "5d8ae93d-4a3d-4680-aa8d-b60ab9dcba31")
+			(uuid "831bbb6d-e217-4e24-9644-bc1773cbb1fb")
 		)
 		(pin "2"
-			(uuid "75c02ba9-5866-42fd-bb3f-9a9d34b595dd")
+			(uuid "f4fd2f9b-7208-4592-b441-b3d165e60b1a")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R34")
+					(reference "Z34")
 					(unit 1)
 				)
 			)
@@ -6283,8 +6283,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "b9487523-cc2a-467c-914d-b2aca61294ad")
-		(property "Reference" "R35"
+		(uuid "46a305a7-08cd-44f9-aa29-c31b820d452e")
+		(property "Reference" "Z35"
 			(at 197.485 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6295,7 +6295,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 197.485 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6306,7 +6306,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 195.58 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -6328,7 +6328,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 195.58 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -6340,15 +6340,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "77912b13-4c7b-4250-a4e4-41884bd44299")
+			(uuid "0d25dc8f-3d6d-438a-965d-20a458ba504a")
 		)
 		(pin "2"
-			(uuid "21abd752-f261-44b2-be37-3e0242858306")
+			(uuid "c6b93f01-d04f-4c3f-9bee-96ddc7c778b6")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R35")
+					(reference "Z35")
 					(unit 1)
 				)
 			)
@@ -6364,8 +6364,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "a5773b23-5e7d-4fc7-9f49-f53d0f7161b9")
-		(property "Reference" "R36"
+		(uuid "c17406d9-284a-41a8-b01b-40b43ecb57f4")
+		(property "Reference" "Z36"
 			(at 207.645 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6376,7 +6376,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 207.645 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6387,7 +6387,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 205.74 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -6409,7 +6409,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 205.74 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -6421,15 +6421,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "19032b02-599c-43bf-bf05-e5cd719128ae")
+			(uuid "d3d7c878-f414-4058-8ef2-6763d7e06e2f")
 		)
 		(pin "2"
-			(uuid "c2c18868-5d28-422b-a713-cda610a3b3f7")
+			(uuid "e9e7c3b8-ae82-46fc-847e-fac12b1b5e84")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R36")
+					(reference "Z36")
 					(unit 1)
 				)
 			)
@@ -6445,7 +6445,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "f7b8ce53-b808-496d-af25-3cd3f62a4e3f")
+		(uuid "674f993b-3bf1-4c49-9a28-67dc181051c4")
 		(property "Reference" "J17"
 			(at 203.835 95.25 90)
 			(show_name no)
@@ -6502,7 +6502,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "95329bd9-ef2e-4320-986e-e0506b56ec66")
+			(uuid "d5c9b0d5-69dd-40ce-8dc0-3a6ba1629d3a")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
@@ -6523,7 +6523,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "3928ae7c-79fc-4ea6-b3f3-665750790ccf")
+		(uuid "091f9923-be5c-4212-9a5a-bd82a348e13c")
 		(property "Reference" "J18"
 			(at 203.835 156.21 90)
 			(show_name no)
@@ -6580,7 +6580,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "a2e47850-11c2-47bf-9c76-6e4e7c315d62")
+			(uuid "0b42f2b1-6dd9-4efb-8caf-c67d7269e939")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
@@ -6601,8 +6601,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "ab7bce94-80b4-4f67-8ee9-d7df64c95ac1")
-		(property "Reference" "R37"
+		(uuid "2ecd0981-c2ad-4f72-a9af-e083c23013ea")
+		(property "Reference" "Z37"
 			(at 255.905 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6613,7 +6613,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 255.905 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6624,7 +6624,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 254 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -6646,7 +6646,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 254 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -6658,15 +6658,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "96f81b83-df40-49b8-b04c-8e0be7736acc")
+			(uuid "51064147-8dcc-41a4-9f96-c451273e8c72")
 		)
 		(pin "2"
-			(uuid "0867a2fd-a4ed-4fd5-b597-df9cda3ec5c5")
+			(uuid "d4e09194-8a67-4393-9878-4afd7d0361eb")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R37")
+					(reference "Z37")
 					(unit 1)
 				)
 			)
@@ -6682,8 +6682,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "09f4284b-dd56-40b1-a216-be067687f5b7")
-		(property "Reference" "R38"
+		(uuid "a37a986d-d3e6-4091-9b49-1802ff89ed18")
+		(property "Reference" "Z38"
 			(at 255.905 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6694,7 +6694,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 255.905 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6705,7 +6705,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 254 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -6727,7 +6727,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 254 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -6739,15 +6739,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "f18c3560-c304-4fcd-a257-4b485213e66a")
+			(uuid "49dccf20-9c0a-4858-9689-62d2c7ccadb5")
 		)
 		(pin "2"
-			(uuid "20573cbc-3408-4a3d-bc5f-b3187af64748")
+			(uuid "17bb9b1f-93ac-4afe-83b0-7d2b3f0dab12")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R38")
+					(reference "Z38")
 					(unit 1)
 				)
 			)
@@ -6763,8 +6763,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "ac894362-e426-40e9-a40d-0b09d7649dc7")
-		(property "Reference" "R39"
+		(uuid "fde60f70-1172-475a-a459-6596eafc99a8")
+		(property "Reference" "Z39"
 			(at 255.905 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6775,7 +6775,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 255.905 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6786,7 +6786,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 254 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -6808,7 +6808,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 254 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -6820,15 +6820,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "66292fbb-19e0-4623-9d57-f612fe782d64")
+			(uuid "eb900dc3-6638-4808-a3fc-550541255895")
 		)
 		(pin "2"
-			(uuid "46590d76-1c4a-4365-a1e4-246c4db4ecfd")
+			(uuid "062597b5-8e61-4d8f-87ef-c3286a0b82a7")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R39")
+					(reference "Z39")
 					(unit 1)
 				)
 			)
@@ -6844,8 +6844,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "3c7b63dd-25cb-4e2c-b104-da83df791dba")
-		(property "Reference" "R40"
+		(uuid "b070625b-271a-4d52-8654-4150f0956aec")
+		(property "Reference" "Z40"
 			(at 255.905 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6856,7 +6856,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "Z"
 			(at 255.905 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6867,7 +6867,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "cuatrera:Z_Axial_P10.16mm_y_P5.08mm"
 			(at 254 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -6889,7 +6889,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistencia o condensador"
 			(at 254 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -6901,15 +6901,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "5e51b775-85a1-4b76-9d34-f9c56070fb38")
+			(uuid "a10adb65-ab4a-4abf-a0f2-62e1d7d70480")
 		)
 		(pin "2"
-			(uuid "40fedeb6-c3f5-4420-ad2c-0872567475b8")
+			(uuid "d86e7657-4998-4e5b-99bc-ec1a5814981c")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
 				(path "/ffa8c4de-dca2-40a3-80f2-6dc450f91346"
-					(reference "R40")
+					(reference "Z40")
 					(unit 1)
 				)
 			)
@@ -6925,7 +6925,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "f12cf0a9-96e6-4d1e-b45b-4bbe44282867")
+		(uuid "a98e3f54-0a67-456e-963a-4603d4867215")
 		(property "Reference" "J19"
 			(at 257.175 95.25 90)
 			(show_name no)
@@ -6982,7 +6982,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "06056107-6e5d-4dd5-90ea-3e8430859edb")
+			(uuid "f5c8399c-1af4-42b0-9fec-510a0cfd10a8")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
@@ -7003,7 +7003,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "35e18c00-a17a-4f16-9513-bbf75c94c630")
+		(uuid "728a012a-964e-4577-9fc8-4ac3355b0e99")
 		(property "Reference" "J20"
 			(at 257.175 156.21 90)
 			(show_name no)
@@ -7060,7 +7060,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "7aeb7a1e-b19d-4c91-9a06-7cfdb572c92a")
+			(uuid "95ba602a-caa8-436d-9b69-9f3951465de2")
 		)
 		(instances
 			(project "cuatrera-v-0-rev-a"
@@ -7081,7 +7081,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "63ba3c15-03e7-4084-be59-d1d3060015db")
+		(uuid "7f92effe-3e9f-4417-8d5d-c32311f7793b")
 		(property "Reference" "H1"
 			(at 104.14 171.45 0)
 			(show_name no)
@@ -7156,7 +7156,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "11830fe9-31d0-4ec2-84c4-129cbd1a55df")
+		(uuid "bb0d6da4-51e3-45e9-a3fe-1e206b1de51f")
 		(property "Reference" "H2"
 			(at 132.08 171.45 0)
 			(show_name no)
@@ -7231,7 +7231,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "d048407b-5553-4e9e-a247-ee030a9fd622")
+		(uuid "28be8e72-6280-40b2-956f-bc48f5e53b76")
 		(property "Reference" "H3"
 			(at 104.14 181.61 0)
 			(show_name no)
@@ -7306,7 +7306,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "7a0a3c05-7a70-4581-a233-94d33a8d071f")
+		(uuid "d48a839a-c60f-4e7c-b76e-2137341413cc")
 		(property "Reference" "H4"
 			(at 132.08 181.61 0)
 			(show_name no)

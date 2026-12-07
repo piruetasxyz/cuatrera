@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "cuatrera")(type "KiCad")(uri "${KIPRJMOD}/cuatrera.pretty")(options "")(descr "huellas propias de cuatrera"))
+)
